@@ -3,7 +3,9 @@
 A multi-model AI-powered customer support web application built with Python, Flask, LangChain, and IBM watsonx.ai.
 
 The project is based on IBM's guided lab from the "Develop Generative AI Applications: Get Started" course on Coursera.
+## Application Preview
 
+![GenAI Customer Support Assistant](demo.png)
 ## Features
 
 - AI-powered customer support assistant
